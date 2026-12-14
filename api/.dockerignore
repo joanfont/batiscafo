@@ -1,0 +1,5 @@
+data
+.env
+.env.sample
+Makefile
+docker-compose.yml

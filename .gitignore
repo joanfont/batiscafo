@@ -1,0 +1,8 @@
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+*.tar.gz
+.env
+**/.env
+api/data/
+parser/

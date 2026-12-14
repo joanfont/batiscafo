@@ -1,0 +1,18 @@
+version: '3.7'
+services:
+  app: 
+    image: joanfont/batiscafo-api
+    build: .
+    depends_on:
+      - redis
+    volumes:
+      - ./:/app
+      - ./data:/data:ro
+    ports:
+      - 8080:80
+    env_file:
+      - .env
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port" , "80", "--reload"]
+
+  redis:
+    image: library/redis:7.0.5-alpine
